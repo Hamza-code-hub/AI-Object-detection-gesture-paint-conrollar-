@@ -8,6 +8,7 @@
 
 <br/><br/>
 
+
 <!-- BADGES ROW 1 -->
 <p>
   <img src="https://img.shields.io/badge/Python-3.9--3.11-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
